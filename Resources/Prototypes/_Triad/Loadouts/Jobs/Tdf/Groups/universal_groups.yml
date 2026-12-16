@@ -185,7 +185,7 @@
 
 # Encryption Keys
 - type: loadoutGroup
-  id: TDFEncryptionKey
+  id: TdfEncryptionKey
   name: loadout-group-contractor-encryption-key
   minLimit: 0
   maxLimit: 5
@@ -196,4 +196,6 @@
   - ContractorEncryptionKeyEngineering
   - ContractorEncryptionKeyScience
   fallbacks:
+  fallbacks:
   - ContractorEncryptionKeyTraffic
+  - ContractorEncryptionKeyMedical
