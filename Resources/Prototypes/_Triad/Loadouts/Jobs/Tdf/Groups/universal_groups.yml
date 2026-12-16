@@ -196,6 +196,5 @@
   - ContractorEncryptionKeyEngineering
   - ContractorEncryptionKeyScience
   fallbacks:
-  fallbacks:
   - ContractorEncryptionKeyTraffic
   - ContractorEncryptionKeyMedical
