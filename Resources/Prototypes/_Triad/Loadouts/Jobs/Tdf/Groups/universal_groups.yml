@@ -197,4 +197,4 @@
   - ContractorEncryptionKeyScience
   fallbacks:
   - ContractorEncryptionKeyTraffic
-  - ContractorEncryptionKeyMedical
+  - TriadEncryptionKeyMedical
